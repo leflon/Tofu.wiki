@@ -15,7 +15,7 @@ Use this command to create a new giveaway in your server. You can use it with an
 **Arguments**:
  - `channel`: The channel where the giveaway will be hosted. The bot needs `Send messages` and `Embed links` in the specified channel.
  - `winners`: The number of winners of the giveaway. Must be an integer greather than 0.
- - `duration`: The time between the giveaway creation and the winners pick. Duration pattern explained at the end of this wiki.
+ - `duration`: The time between the giveaway creation and the winners pick. Duration pattern is explained [here](https://github.com/Hickacou/OC-Bot/wiki/oc!giveaway/#duration-pattern).
  - `name`: The name of the giveaway.
 
 **If the Giveaway message or channel (example below) is deleted, the giveaway is automatically deleted from database.**
@@ -47,6 +47,14 @@ oc!giveaway list
 ```
 Use this command to list the last 10 giveaways hosted in your server. Both finished and going-on giveaways are listed.
 
+** New giveaway features are coming soon!**
 
+## Duration pattern
+A duration is written in the following pattern : `XdYhZm`
+This way, the duration is equal to **X** days, **Y** hours and **Z** minutes. You can't set the amount of seconds.
 
-**== New giveaway features are coming soon! ==**
+You can omit up to 2 values. For example : `XdZm`, `Zm`, `XdYh` and `YhZm` are all correct duration formats.
+### Examples : 
+ - `7d10h45m` : 7 days, 10 hours, 45 minutes
+ - `1m`: *(0 day, 0 hour,)* 1 minute
+ - `7d30m`: 7 days, *(0 hour,)* 30 minutes
