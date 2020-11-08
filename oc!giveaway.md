@@ -10,22 +10,36 @@
 ```
 oc!giveaway create [channel: Channel] [winners: Number] [duration: Duration] [name: String]
 ```
-Use this command to create a new giveaway in your server. You can use it with any arguments you want. Missing ones will be asked later.
+Use this command to create a new giveaway in your server. You can use it with any arguments. Missing parameters will be asked later.
+
 **Arguments**:
  - `channel`: The channel where the giveaway will be hosted. The bot needs `Send messages` and `Embed links` in the specified channel.
  - `winners`: The number of winners of the giveaway. Must be an integer greather than 0.
- - `duration`: The time between the giveaway creation and the winners pick. Must follow the pattern. Duration formatting explained in the end.
+ - `duration`: The time between the giveaway creation and the winners pick. Duration pattern explained at the end of this wiki.
  - `name`: The name of the giveaway.
+
+**If the Giveaway message or channel (example below) is deleted, the giveaway is automatically deleted from database.**
+
+**In the same way, if bot is removed from the server, all unfinished giveaways are automatically deleted from database.**
+
+![Example 1](https://i.imgur.com/YJ2RLqF.png)
+ - **1**: Giveaway channel
+ - **2**: Giveaway message
+
+Removing someone's reaction from the Giveaway message will remove their participation. However, if they want to participate back, they can re-add the reaction whenever they want. If you want to host a private giveaway, consider doing it in a private channel. 
+
+**Neither bots or giveaway host can win a giveaway.**
 
 - cancel
 ```
 oc!giveaway cancel <id: Number>
 ```
 Use this command to cancel a giveaway. You can't cancel an alreay finished giveaway.
+
 **Arguments**:
 `id`: The ID of the giveaway. It is a positive integer. You can find it in the footer of the embed sent to confirm a giveaway creation (example below) or using the `list` command.
 
-![Example giveaway creation embed](https://i.imgur.com/jIM1s2i.jpg)
+![Example 2](https://i.imgur.com/jIM1s2i.jpg)
 
 - list
 ```
