@@ -47,7 +47,7 @@ oc!giveaway list
 ```
 Use this command to list the last 10 giveaways hosted in your server. Both finished and going-on giveaways are listed.
 
-** New giveaway features are coming soon!**
+**New giveaway features are coming soon!**
 
 ## Duration pattern
 A duration is written in the following pattern : `XdYhZm`
