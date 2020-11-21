@@ -1,5 +1,5 @@
-# OC Bot wiki
-## oc!giveaway
+# Tofu wiki
+## tofu giveaway
 ### Organize a giveaway in your server!
  - Module: `Server`
  - Required permissions: `Manage Server`
@@ -8,14 +8,14 @@
 #### Subcommands
  - create
 ```
-oc!giveaway create [channel: Channel] [winners: Number] [duration: Duration] [name: String]
+tofu giveaway create [channel: Channel] [winners: Number] [duration: Duration] [name: String]
 ```
 Use this command to create a new giveaway in your server. You can use it with any arguments. Missing parameters will be asked later.
 
 **Arguments**:
  - `channel`: The channel where the giveaway will be hosted. The bot needs `Send messages` and `Embed links` in the specified channel.
  - `winners`: The number of winners of the giveaway. Must be an integer greather than 0.
- - `duration`: The time between the giveaway creation and the winners pick. Duration pattern is explained [here](https://github.com/Hickacou/OC-Bot/wiki/oc!giveaway/#duration-pattern).
+ - `duration`: The time between the giveaway creation and the winners pick. Duration pattern is explained [here](https://github.com/Hickacou/Tofu/wiki/giveaway/#duration-pattern).
  - `name`: The name of the giveaway.
 
 **If the Giveaway message or channel (example below) is deleted, the giveaway is automatically deleted from database.**
@@ -32,7 +32,7 @@ Removing someone's reaction from the Giveaway message will remove their particip
 
 - cancel
 ```
-oc!giveaway cancel <id: Number>
+tofu giveaway cancel <id: Number>
 ```
 Use this command to cancel a giveaway. You can't cancel an alreay finished giveaway.
 
@@ -43,7 +43,7 @@ Use this command to cancel a giveaway. You can't cancel an alreay finished givea
 
 - list
 ```
-oc!giveaway list
+tofu giveaway list
 ```
 Use this command to list the last 10 giveaways hosted in your server. Both finished and going-on giveaways are listed.
 
